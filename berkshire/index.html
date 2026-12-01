@@ -36,7 +36,7 @@
       "url": "https://blueberry-media.co.uk/berkshire",
       "name": "LinkedIn Agency for Berkshire B2B Founders | Blueberry Media",
       "description": "Blueberry Media is a LinkedIn agency based in Hungerford, Berkshire, helping B2B founders across the Thames Valley build visibility. Initial 90-day sprint, then monthly rolling.",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-01",
       "inLanguage": "en-GB",
       "isPartOf": {"@id": "https://blueberry-media.co.uk/#website"},
       "breadcrumb": {"@id": "https://blueberry-media.co.uk/berkshire#breadcrumb"},
@@ -65,14 +65,16 @@
       ]
     },
     {
-      "@type": ["Organization", "ProfessionalService"],
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
       "@id": "https://blueberry-media.co.uk/#organisation",
       "name": "Blueberry Media",
       "url": "https://blueberry-media.co.uk",
       "logo": "https://blueberry-media.co.uk/images/logo.png",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Hungerford",
         "addressRegion": "Berkshire",
         "addressCountry": "GB"
       },
@@ -81,8 +83,33 @@
         "latitude": 51.4151,
         "longitude": -1.5156
       },
-      "areaServed": "GB",
-      "sameAs": ["https://www.linkedin.com/company/blueberry-media"]
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "City",
+          "name": "London"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "founder": {
+        "@id": "https://blueberry-media.co.uk/about#josh-huggins"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/blueberrymedia-linkedin-personal-branding",
+        "https://www.crunchbase.com/organization/blueberry-media-digital-ltd",
+        "https://clutch.co/profile/blueberry-media",
+        "https://www.sortlist.co.uk/agency/blueberry-media"
+      ]
     },
     {
       "@type": "FAQPage",
