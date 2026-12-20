@@ -44,6 +44,12 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://blueberry-media.co.uk/linkedin-glossary</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://blueberry-media.co.uk/faq</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -60,7 +66,7 @@
     <loc>https://blueberry-media.co.uk/linkedin-by-role</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <!-- Sector pages (role hub) -->
   <url>
@@ -160,7 +166,7 @@
     <loc>https://blueberry-media.co.uk/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <!-- Blog posts -->
   <url>
@@ -474,43 +480,67 @@
     <loc>https://blueberry-media.co.uk/linkedin-agency</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://blueberry-media.co.uk/london</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://blueberry-media.co.uk/manchester</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://blueberry-media.co.uk/bristol</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://blueberry-media.co.uk/edinburgh</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://blueberry-media.co.uk/cambridge</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://blueberry-media.co.uk/leeds</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://blueberry-media.co.uk/birmingham</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://blueberry-media.co.uk/oxford</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://blueberry-media.co.uk/glasgow</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://blueberry-media.co.uk/brighton</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <!-- Local pages (Berkshire) -->
   <url>
