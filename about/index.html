@@ -226,6 +226,20 @@ nav{position:fixed;top:0;left:0;right:0;width:100%;z-index:100;background:rgba(2
 .text-link{color:#695AFF;font-size:15px;font-weight:600;display:inline-block;padding:12px 0}
 .text-link:hover{text-decoration:underline}
 
+/* Cited in */
+#cited{padding:64px 0 0}
+.cited-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:22px}
+.cited-card{display:grid;grid-template-columns:150px minmax(0,1fr);background:#fff;border:1px solid rgba(14,14,68,0.12);border-radius:16px;overflow:hidden;color:#0E0E44;text-decoration:none;transition:border-color 0.2s}
+.cited-card:hover{border-color:#695AFF}
+.cited-card:focus-visible{outline:2px solid #695AFF;outline-offset:3px}
+.cited-logo{display:flex;align-items:center;justify-content:center;background:#f7f7fc;border-right:1px solid rgba(14,14,68,0.08)}
+.cited-text{display:flex;flex-direction:column;gap:6px;padding:22px 24px}
+.cited-meta{font-size:13px;color:rgba(14,14,68,0.68)}
+.cited-title{font-size:16px;font-weight:600;line-height:1.45;letter-spacing:-0.01em}
+.cited-link{margin-top:auto;padding-top:8px;font-size:14px;font-weight:500;color:#5142d6}
+@media(max-width:900px){.cited-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.cited-card{grid-template-columns:1fr}.cited-logo{height:84px;border-right:none;border-bottom:1px solid rgba(14,14,68,0.08)}}
+
 /* Story */
 #story{padding:88px 0}
 .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
@@ -453,6 +467,31 @@ footer{background:#0E0E44;padding:64px 0 32px}
         <div class="stat-num"><span data-count="3">3</span>+</div>
         <div class="stat-label">Countries with active clients today. We work with leaders anywhere.</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- CITED IN -->
+<section id="cited">
+  <div class="container">
+    <h2 class="section-h2 fade-up">Our LinkedIn insights have been cited in</h2>
+    <div class="cited-grid fade-up">
+      <a class="cited-card" href="https://www.forbes.com/sites/dougmelville/2026/06/28/at-cannes-c-suite-content-creators-are-becoming-the-new-influencers/" target="_blank" rel="noopener">
+        <span class="cited-logo"><img src="/images/logo-forbes.png" alt="Forbes" width="95" height="24" loading="lazy"></span>
+        <span class="cited-text">
+          <span class="cited-meta">Contributor article, June 2026</span>
+          <span class="cited-title">At Cannes, C-Suite Content Creators Are Becoming The New Influencers</span>
+          <span class="cited-link">Read the article &rarr;</span>
+        </span>
+      </a>
+      <a class="cited-card" href="https://stan.store/blog/employee-generated-content-2026/" target="_blank" rel="noopener">
+        <span class="cited-logo"><img src="/images/logo-stan.png" alt="Stan" width="98" height="32" loading="lazy"></span>
+        <span class="cited-text">
+          <span class="cited-meta">Creator platform, August 2026</span>
+          <span class="cited-title">The Employee Creator Boom of 2026</span>
+          <span class="cited-link">Read the article &rarr;</span>
+        </span>
+      </a>
     </div>
   </div>
 </section>
